@@ -17,5 +17,5 @@ def apply (criteria,n):
         if criteria(i)==True:
             num+=1
     return num
-
+print(type((1,2,3)))
     
