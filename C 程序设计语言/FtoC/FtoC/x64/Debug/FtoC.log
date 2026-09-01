@@ -1,0 +1,3 @@
+﻿  FtoC.c
+D:\0-Documents\Learning Progress\C 程序设计语言\FtoC\FtoC\FtoC.c(12,9): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  FtoC.vcxproj -> D:\0-Documents\Learning Progress\C 程序设计语言\FtoC\x64\Debug\FtoC.exe
